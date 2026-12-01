@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=26&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&width=600&height=60&lines=Senior+Flutter+Developer;Mobile+Solutions+Architect;Cross-Platform+Engineer" alt="Senior Flutter Developer · Mobile Solutions Architect · Cross-Platform Engineer" />
 
-**Senior Software Engineer · 8+ years building scalable, production-grade mobile and cross-platform applications**
+**Senior Software Engineer · 2+ years building scalable, production-grade mobile and cross-platform applications**
 
 <br>
 
